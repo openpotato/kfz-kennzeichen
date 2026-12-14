@@ -23,6 +23,8 @@ Die Daten liegen jeweils im CSV-Format vor.
 + [Übersicht Kraftfahrzeug-Kennzeichen für Deutschland von A bis Z](https://www.kba.de/DE/Service/Kennzeichen/kennzeichen_node.html)
 + [Fahrzeug-Zulassungsverordnung, Anlage 2 (zu § 9 Absatz 1 Satz 6)](https://www.gesetze-im-internet.de/fzv_2023/anlage_2.html)
 
++ [Liste diplomatischer Vertretungen und internationaler Organisationen (Bundesministerium für Verkehr, IFG-Auskunft vom 11.03.2026)](https://fragdenstaat.de/anfrage/diplomatenkennzeichen-codes/) – Kennziffern in `src/de/diplomatenkennzeichen.csv`; Arbeitsdokument mit angegebenem Stand 17.06.2022, freie und reservierte Nummern nicht enthalten.
+
 ### Österreich
 
 + [Abkürzungen auf österreichischen Kennzeichentafeln](https://www.oesterreich.gv.at/themen/mobilitaet/kfz/5/1.html)
