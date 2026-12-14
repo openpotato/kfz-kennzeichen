@@ -1,0 +1,217 @@
+Nationalitätszeichen,Kennziffer,Typ,Bedeutung
+D,10,Diplomatische Vertretung,Nuntiatur
+D,11,Diplomatische Vertretung,Ägypten
+D,12,Diplomatische Vertretung,Angola
+D,13,Diplomatische Vertretung,Albanien
+D,14,Diplomatische Vertretung,Äthiopien
+D,15,Diplomatische Vertretung,Afghanistan
+D,16,Diplomatische Vertretung,Algerien
+D,17,Diplomatische Vertretung,Vereinigte Staaten
+D,18,Diplomatische Vertretung,Argentinien
+D,19,Diplomatische Vertretung,Australien
+D,20,Diplomatische Vertretung,Bangladesch
+D,21,Diplomatische Vertretung,Belgien
+D,22,Diplomatische Vertretung,Brunei
+D,23,Diplomatische Vertretung,Bulgarien
+D,24,Diplomatische Vertretung,Myanmar
+D,25,Diplomatische Vertretung,Bolivien
+D,26,Diplomatische Vertretung,Brasilien
+D,27,Diplomatische Vertretung,Burundi
+D,28,Diplomatische Vertretung,Chile
+D,29,Diplomatische Vertretung,China
+D,30,Diplomatische Vertretung,Costa Rica
+D,31,Diplomatische Vertretung,Belarus
+D,32,Diplomatische Vertretung,Bosnien und Herzegowina
+D,33,Diplomatische Vertretung,Äquatorialguinea
+D,34,Diplomatische Vertretung,Dänemark
+D,35,Diplomatische Vertretung,Benin
+D,36,Diplomatische Vertretung,Dominikanische Republik
+D,37,Diplomatische Vertretung,Ecuador
+D,38,Diplomatische Vertretung,Elfenbeinküste
+D,39,Diplomatische Vertretung,El Salvador
+D,40,Diplomatische Vertretung,Kosovo
+D,41,Diplomatische Vertretung,Estland
+D,42,Diplomatische Vertretung,Liechtenstein
+D,43,Diplomatische Vertretung,Montenegro
+D,44,Diplomatische Vertretung,Finnland
+D,45,Diplomatische Vertretung,Frankreich
+D,46,Diplomatische Vertretung,Gabun
+D,47,Diplomatische Vertretung,Ghana
+D,48,Diplomatische Vertretung,Griechenland
+D,49,Diplomatische Vertretung,Vereinigtes Königreich
+D,50,Diplomatische Vertretung,Guatemala
+D,51,Diplomatische Vertretung,Guinea
+D,52,Diplomatische Vertretung,Lettland
+D,53,Diplomatische Vertretung,Litauen
+D,54,Diplomatische Vertretung,Haiti
+D,55,Diplomatische Vertretung,Honduras
+D,56,Diplomatische Vertretung,Indien
+D,57,Diplomatische Vertretung,Indonesien
+D,58,Diplomatische Vertretung,Irak
+D,59,Diplomatische Vertretung,Iran
+D,60,Diplomatische Vertretung,Irland
+D,61,Diplomatische Vertretung,Island
+D,62,Diplomatische Vertretung,Laos
+D,63,Diplomatische Vertretung,Kap Verde
+D,64,Diplomatische Vertretung,Israel
+D,65,Diplomatische Vertretung,Italien
+D,66,Diplomatische Vertretung,Jamaika
+D,67,Diplomatische Vertretung,Japan
+D,68,Diplomatische Vertretung,Jemen
+D,69,Diplomatische Vertretung,Jordanien
+D,70,Diplomatische Vertretung,Serbien
+D,71,Diplomatische Vertretung,Kuwait
+D,72,Diplomatische Vertretung,Kuba
+D,73,Diplomatische Vertretung,Katar
+D,74,Diplomatische Vertretung,Kamerun
+D,75,Diplomatische Vertretung,Kanada
+D,76,Diplomatische Vertretung,Kenia
+D,77,Diplomatische Vertretung,Kolumbien
+D,78,Diplomatische Vertretung,Republik Kongo
+D,79,Diplomatische Vertretung,Südkorea
+D,80,Diplomatische Vertretung,Libanon
+D,81,Diplomatische Vertretung,Liberia
+D,82,Diplomatische Vertretung,Libyen
+D,83,Diplomatische Vertretung,Lesotho
+D,84,Diplomatische Vertretung,Luxemburg
+D,85,Diplomatische Vertretung,Madagaskar
+D,86,Diplomatische Vertretung,Malawi
+D,87,Diplomatische Vertretung,Malaysia
+D,88,Diplomatische Vertretung,Mali
+D,89,Diplomatische Vertretung,Marokko
+D,90,Diplomatische Vertretung,Mauretanien
+D,91,Diplomatische Vertretung,Mexiko
+D,92,Diplomatische Vertretung,Malta
+D,93,Diplomatische Vertretung,Monaco
+D,94,Diplomatische Vertretung,Nepal
+D,95,Diplomatische Vertretung,Neuseeland
+D,96,Diplomatische Vertretung,Nicaragua
+D,97,Diplomatische Vertretung,Niederlande
+D,98,Diplomatische Vertretung,Niger
+D,99,Diplomatische Vertretung,Nigeria
+D,100,Diplomatische Vertretung,Norwegen
+D,101,Diplomatische Vertretung,Mongolei
+D,102,Diplomatische Vertretung,Mosambik
+D,103,Diplomatische Vertretung,Oman
+D,104,Diplomatische Vertretung,Burkina Faso
+D,105,Diplomatische Vertretung,Österreich
+D,106,Diplomatische Vertretung,Pakistan
+D,107,Diplomatische Vertretung,Panama
+D,108,Diplomatische Vertretung,Paraguay
+D,109,Diplomatische Vertretung,Peru
+D,110,Diplomatische Vertretung,Philippinen
+D,111,Diplomatische Vertretung,Polen
+D,112,Diplomatische Vertretung,Portugal
+D,113,Diplomatische Vertretung,Papua-Neuguinea
+D,114,Diplomatische Vertretung,Namibia
+D,115,Diplomatische Vertretung,Ruanda
+D,116,Diplomatische Vertretung,Rumänien
+D,117,Diplomatische Vertretung,Sambia
+D,118,Diplomatische Vertretung,Saudi-Arabien
+D,119,Diplomatische Vertretung,Schweden
+D,120,Diplomatische Vertretung,Schweiz
+D,121,Diplomatische Vertretung,Senegal
+D,122,Diplomatische Vertretung,Sierra Leone
+D,123,Diplomatische Vertretung,Singapur
+D,124,Diplomatische Vertretung,Simbabwe
+D,126,Diplomatische Vertretung,Spanien
+D,127,Diplomatische Vertretung,Sri Lanka
+D,128,Diplomatische Vertretung,Sudan
+D,129,Diplomatische Vertretung,Südafrika
+D,130,Diplomatische Vertretung,Syrien
+D,131,Diplomatische Vertretung,Tansania
+D,132,Diplomatische Vertretung,Thailand
+D,133,Diplomatische Vertretung,Togo
+D,134,Diplomatische Vertretung,Tonga
+D,135,Diplomatische Vertretung,Tschechien
+D,136,Diplomatische Vertretung,Tschad
+D,137,Diplomatische Vertretung,Türkei
+D,138,Diplomatische Vertretung,Tunesien
+D,139,Diplomatische Vertretung,Uganda
+D,140,Diplomatische Vertretung,Russland
+D,141,Diplomatische Vertretung,Uruguay
+D,142,Diplomatische Vertretung,Ungarn
+D,143,Diplomatische Vertretung,Ukraine
+D,146,Diplomatische Vertretung,Venezuela
+D,147,Diplomatische Vertretung,Vietnam
+D,148,Diplomatische Vertretung,Vereinigte Arabische Emirate
+D,151,Diplomatische Vertretung,Demokratische Republik Kongo
+D,152,Diplomatische Vertretung,Zentralafrikanische Republik
+D,153,Diplomatische Vertretung,Zypern
+D,154,Diplomatische Vertretung,Kroatien
+D,155,Diplomatische Vertretung,Slowenien
+D,156,Diplomatische Vertretung,Aserbaidschan
+D,157,Diplomatische Vertretung,Slowakei
+D,158,Diplomatische Vertretung,Kasachstan
+D,159,Diplomatische Vertretung,Nordmazedonien
+D,160,Diplomatische Vertretung,Usbekistan
+D,161,Diplomatische Vertretung,Eritrea
+D,162,Diplomatische Vertretung,Georgien
+D,163,Diplomatische Vertretung,Tadschikistan
+D,164,Diplomatische Vertretung,Bahrain
+D,165,Diplomatische Vertretung,Kambodscha
+D,166,Diplomatische Vertretung,Armenien
+D,167,Diplomatische Vertretung,Kirgisistan
+D,168,Diplomatische Vertretung,Republik Moldau
+D,169,Diplomatische Vertretung,Turkmenistan
+D,170,Internationale Organisation,ILO
+D,171,Internationale Organisation,EZB
+D,172,Internationale Organisation,EASA
+D,173,Internationale Organisation,UNHCR
+D,174,Internationale Organisation,OCCAR
+D,175,Internationale Organisation,IOM
+D,176,Internationale Organisation,Arabische Liga
+D,177,Internationale Organisation,DFJW
+D,178,Internationale Organisation,ESOC
+D,179,Internationale Organisation,NETMA
+D,180,Internationale Organisation,ESO
+D,181,Internationale Organisation,EMBL
+D,182,Internationale Organisation,Europäische Kommission
+D,183,Internationale Organisation,EPA
+D,184,Internationale Organisation,OECD
+D,185,Internationale Organisation,WFP
+D,186,Internationale Organisation,EUMETSAT
+D,187,Internationale Organisation,EAC
+D,188,Internationale Organisation,UNESCO-Institut für Pädagogik (UIL)
+D,189,Internationale Organisation,DPJW
+D,190,Internationale Organisation,IFC (Weltbankgruppe)
+D,191,Internationale Organisation,WHO – Europäisches Zentrum für Umwelt und Gesundheit
+D,192,Internationale Organisation,UNEP/CMS
+D,193,Internationale Organisation,UNFCCC
+D,194,Internationale Organisation,UNV
+D,195,Internationale Organisation,Internationaler Seegerichtshof (ISGH)
+D,196,Internationale Organisation,UNIC
+D,197,Internationale Organisation,UNCCD
+D,198,Internationale Organisation,UNESCO-UNEVOC
+D,199,Internationale Organisation,Universität der Vereinten Nationen (UNU)
+D,200,Diplomatische Vertretung,Mauritius
+D,201,Diplomatische Vertretung,Nordkorea
+D,202,Diplomatische Vertretung,Dschibuti
+D,203,Diplomatische Vertretung,Guinea-Bissau
+D,204,Diplomatische Vertretung,Südsudan
+D,205,Diplomatische Vertretung,Botswana
+D,206,Diplomatische Vertretung,Malediven
+D,300,Internationale Organisation,UNOOSA/UN-SPIDER
+D,301,Internationale Organisation,UNEP/TEEB
+D,302,Internationale Organisation,IRENA/IITC
+D,303,Internationale Organisation,Global Crop Diversity Trust
+D,304,Internationale Organisation,UN SDG Action Campaign
+D,305,Internationale Organisation,UNDP/oneHR
+D,306,Internationale Organisation,UNICEF – Büro Berlin
+D,307,Internationale Organisation,Weltbank – Büro Berlin
+D,308,Internationale Organisation,UNRISD
+D,309,Internationale Organisation,UNOPS/ICAT und UNOPS/NDC
+D,310,Internationale Organisation,UN-Habitat/GWOPA
+D,311,Internationale Organisation,UNSSC Bonn
+D,312,Internationale Organisation,WHO – Büro Berlin (Pandemie- und Epidemieaufklärung)
+D,313,Internationale Organisation,UNITAR
+D,314,Internationale Organisation,UNDP
+D,315,Internationale Organisation,UNAIDS
+D,316,Internationale Organisation,UN DESA/GGCE
+D,317,Internationale Organisation,BIZ
+D,318,Internationale Organisation,EZMW
+D,319,Internationale Organisation,EU-LAK-Stiftung
+D,320,Internationale Organisation,UNFPA
+D,321,Internationale Organisation,AMLA
+D,322,Internationale Organisation,UN Women
+D,323,Internationale Organisation,IHRA
